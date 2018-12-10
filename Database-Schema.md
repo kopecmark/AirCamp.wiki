@@ -27,7 +27,6 @@
 | `check_in_time` | string | not null |
 | `check_out_time` | string | not null |
 | `location` | ???? | not null | 
-| `icon_url` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 

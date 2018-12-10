@@ -6,7 +6,7 @@
 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (reserve a site)
+- Users can't use certain features without logging in (reserve a site/listing)
 
 ## 3. Listing 
 **Estimated completion date: 12/15/2018 (duration: 2 days)**

@@ -1,6 +1,22 @@
+## Components
+Our components are organized as follows:
++ `Root`
+  + `App`
+    + `NavBar`
+    + (main component goes here)
+    + `Footer`
+
 ## Frontend Routes
-* `/` - home page
-* `/signup` - SessionForm to sign up
-* `/login` - SessionForm to login
-* `/listings` - search page
-* `/listings/:listingId` - show page for specific listing and reviews for the listing
+Rendered between the NavBar and the Footer
+
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/listings`
+  + `ListingsIndex`
+    + `ListingsIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`

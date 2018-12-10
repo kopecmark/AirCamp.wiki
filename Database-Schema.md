@@ -26,9 +26,6 @@
 | `daily_cost` | float | not null |
 | `check_in_time` | string | not null |
 | `check_out_time` | string | not null |
-| `is_camping` | boolean | not null |
-| `local_activities` | array | not null | 
-| `check_out_before` | string | not null | 
 | `location` | ???? | not null | 
 | `icon_url` | string | not null |
 | `created_at` | datetime | not null |

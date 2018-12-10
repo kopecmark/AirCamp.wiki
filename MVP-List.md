@@ -1,1 +1,35 @@
-Welcome to the AirCamp wiki!
+##1. Hosting on Heroku 
+**Estimated completion date: 12/11/2018 (duration: 0.5 day)**
+
+##2. New account creation, login, and guest/demo login 
+**Estimated completion date: 12/13/2018 (duration: 2 days)**
+
+- Users can sign up, sign in, log out
+- Users can use a demo login to try the site
+- Users can't use certain features without logging in (reserve a site)
+
+##3. Listing 
+**Estimated completion date: 12/15/2018 (duration: 2 days)**
+- Users can view the listing show page which shows all the listings
+- Users can view specific listings and listing information
+
+##4. Review 
+**Estimated completion date: 12/17/2018 (duration: 2 day)**
+- Users can _view_ reviews for all listings
+- Logged in users can _create_ reviews  
+- Logged in users can _update_ their own reviews
+- Logged in users can _delete_ their own reviews
+
+##5. Bookings 
+**Estimated completion date: 12/18/2018 (duration: 1 day)**
+- Logged in users can _create_ a booking
+- Logged in users can _delete_ a booking they created
+- Logged in users can _view_ their own bookings
+
+##6. Search
+**Estimated completion date: 04/20/2018 (duration: 2 days)**
+- Users can search for listings by entering a location
+- Users can select pre-defined filters to narrow their search results and update the results on Google Maps
+
+##7. Production README 
+**Estimated completion date: 12/21/2018 (duration: 0.5 days)**

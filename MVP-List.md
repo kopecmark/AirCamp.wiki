@@ -6,21 +6,12 @@ AirCamp, a Hipcamp clone, is an application that allows users to tent out their 
 ## 2. New account creation, login, and guest/demo login 
 **Estimated completion date: 12/13/2018 (duration: 2 days)**
 
-<<<<<<< HEAD
 - [ ] Users can sign up, sign in, log out
 - [ ] Users can use a demo login to try the site
 - [ ] Users can't use certain features without logging in (reserve a site/listing)
 - [ ] Adequate styling
 - [ ] Smooth, bug-free navigation
 - [ ] Adequate and appropriate seeds to demonstrate the feature
-=======
-- Users can sign up, sign in, log out
-- Users can use a demo login to try the site
-- Users can't use certain features without logging in (reserve a site/listing)
-- [x] Adequate styling
- Smooth, bug-free navigation
- Adequate and appropriate seeds to demonstrate the feature
->>>>>>> b00be0cbeff22295cfa93a3252798f63f692f600
 
 ## 3. Listing 
 **Estimated completion date: 12/15/2018 (duration: 2 days)**

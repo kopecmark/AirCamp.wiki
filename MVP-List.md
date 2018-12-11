@@ -9,7 +9,7 @@ AirCamp, a Hipcamp clone, is an application that allows users to tent out their 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (reserve a site/listing)
-- [ ] Adequate styling
+- [] Adequate styling
  Smooth, bug-free navigation
  Adequate and appropriate seeds to demonstrate the feature
 

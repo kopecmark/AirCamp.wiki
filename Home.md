@@ -5,8 +5,7 @@ Welcome to the AirCamp wiki!
 [AirCamp Heroku]() (this link does not work yet)
 
 + [MVP list](mvp-list)
++ [Backend Routes](backend-routes)
 + [Schema](database-schema)
-+ [Routes](mvp-list)
++ [Frontend Routes and Components](frontend-routes-and-components)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireframes)

@@ -1,6 +1,6 @@
-## `Users`
+## `users`
 
-| column name | data type | details |
+| column_name | data_type | details |
 | -- |:---:| --|
 | `id`  | integer | not null, primary key |
 | `email` | string | not null, indexed, unique |
@@ -15,45 +15,42 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `Listings`
+## `listings`
 
-| column name | data type | details |
+| column_name | data_type | details |
 | -- |:---:| --|
 | `id`  | integer | not null, primary key |
 | `user_id`  | integer |  not null, indexed, foreign key |
 | `site_title` | string | not null |
-| `description` | textarea | not null |
+| `description` | text | not null |
 | `daily_cost` | float | not null |
 | `check_in_time` | string | not null |
 | `check_out_time` | string | not null |
-| `location` | ???? | not null | 
+| `location` | string | not null | 
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * index on foreign key `user_id` references `users`
-* consider making activities another table and potentially a table for amenities
 
-## `Listing Photos` 
-| column name | data type | details |
+## `activities`
+| column_name | data_type | details |
 | -- |:---:| --|
 | `id`  | integer | not null, primary key |
-| `listing_id` | integer | not null, indexed, foreign key  |
-| `image_url` | string | not null | 
-| `order` | integer | not null |
+| `activity` | string | not null |
+
+## `listingActivities
+| column_name | data_type | details |
+| -- |:---:| --|
+| `id`  | integer | not null, primary key |
+| `listing_id`  | integer | not null, indexed, foreign key|
+| `activity_id`  | integer | not null, indexed, foreign key|
+
 * index on foreign key `listing_id` references `listings`
+* index on foreign key `activity_id` references `activities`
 
-## `Listing Photos` 
-| column name | data type | details |
-| -- |:---:| --|
-| `id`  | integer | not null, primary key |
-| `listing_id` | integer | not null, indexed, foreign key  |
-| `image_url` | string | not null | 
-| `order` | integer | not null |
+## `bookings`
 
-
-## `Bookings`
-
-| column name | data type | details |
+| column_name | data_type | details |
 | -- |:---:| --|
 | `id`  | integer | not null, primary key |
 | `user_id`  | integer |  not null, indexed, foreign key |
@@ -67,14 +64,14 @@
 * index on foreign key `user_id` references `users`
 * index on foreign key `listing_id` references `listings`
 
-## `Reviews`
+## `reviews`
 
-| column name | data type | details |
+| column_name | data_type | details |
 | -- |:---:| --|
 | `id`  | integer | not null, primary key |
 | `user_id`  | integer |  not null, indexed, foreign key |
 | `listing_id` | integer | not null, indexed, foreign key |
-| `comment`  | textarea |  not null |
+| `comment`  | text |  not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 

@@ -18,5 +18,8 @@ Rendered between the NavBar and the Footer
 + `/listings`
   + `ListingsIndex`
     + `ListingsIndexItem`
+  + `/id/
+    + `listingShow
 + `/users/:userId`
   + `ProfileComponent`
+

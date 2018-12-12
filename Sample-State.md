@@ -18,7 +18,7 @@
         email: christian.bale@gmailer.com,
         firstName: Christian,
         lastName: Bale,
-        userImgUrl: "./images/christianbale.jpg",
+        userImgUrl: "./images/christianbale.jpg"
       },
     }, 
     listings: {
@@ -31,7 +31,8 @@
         checkInTime: "4 PM"
         checkOutTime "2 PM", 
         maxCapacity: 4, 
-        location: "http://googlelocationaddress.com",
+        location: "yosemete national park google search",
+        locationPhotos: ["http://aws.photo1.jpg", "http://aws.photo2.jpg", "http://aws.photo3.jpg"]
 
       }, 
     }, 

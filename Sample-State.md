@@ -65,14 +65,6 @@
         comment: "Saw Alex Honold and was in the background of his new film. So Cool!!",
         createdAt: "10:10:10 09/10/2018"
       }
-    },
-    listingPhotos: {
-       100: {
-         id: 100,
-         listingId: 20, 
-         imageUrl: "./images/clifftop.jpg",
-         order: 1
-       }
     }
   },
 

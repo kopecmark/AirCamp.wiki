@@ -26,7 +26,8 @@
 | `daily_cost` | float | not null |
 | `check_in_time` | string | not null |
 | `check_out_time` | string | not null |
-| `location` | string | not null | 
+| `lng` | float | not null |
+| `lat` | float | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 

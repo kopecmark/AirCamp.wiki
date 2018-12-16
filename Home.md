@@ -2,7 +2,7 @@ Welcome to the AirCamp wiki!
 
 # AirCamp Proposal
 
-[AirCamp Heroku]() (this link does not work yet)
+[AirCamp Heroku](https://air-camp.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Backend Routes](backend-routes)
